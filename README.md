@@ -4,7 +4,7 @@
 
 ![Kaka Card虛擬卡](kaka-vcc.jpg)
 
-**[Kaka Card虛擬信用卡](https://dashboard.kakapayment.com/register?invitationCode=668463)** 是一個老牌穩定營運多年的適用於跨境電商、FB廣告營銷投放、聯盟營銷Media Buy、海淘採購、AI付費訂閱等多種用途的全球萬事達Visa虛擬卡網上自助開卡平台。提供便捷的虛擬卡自助開卡服務，成熟可靠穩定，為用戶提供專業的全球網上支付解決方案，讓您輕鬆進行國際支付。
+**[Kaka Card虛擬信用卡](https://dashboard.kakapayment.com/register?invitationCode=668463)** 是一個老牌穩定營運多年的適用於跨境電商、FB廣告營銷投放、聯盟營銷Media Buy、海淘採購、AI付費訂閱等多種用途的全球Visa萬事達VCC虛擬卡網上自助開卡平台。提供便捷的虛擬卡自助開卡服務，成熟可靠穩定，為用戶提供專業的全球網上支付解決方案，讓您輕鬆進行國際支付。
 
 ## Kaka Card虛擬信用卡平台有哪些優勢特點？
 
