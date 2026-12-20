@@ -135,5 +135,3 @@ Kaka Card虛擬卡平台專門有兩款卡BIN為529366和537872的萬事達虛�
 ## 適合TikTok Shop小店落單的萬事達Visa虛擬信用卡BIN
 
 在TikTok生態圈中，除了TikTok充值金幣、TikTok Ads投放廣告外，TikTok Shop小店買家號落單亦是一大虛擬信用卡支付場景。咁適用於TikTok Shop小店落單付款嘅虛擬信用卡有咩推薦呢？Kaka Card虛擬卡，使用內置嘅「協助選擇」功能可以查詢到，以下卡BIN喺 TikTok Shop落單方面都有成功支付記錄：404038、556150、441112、485932、436797。
-
-[社媒账号，欢迎关注](https://substack.com/@vccbus)
