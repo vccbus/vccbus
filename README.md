@@ -1,4 +1,4 @@
-# Kaka Card虛擬信用卡美國香港萬事達Visa虛擬卡發卡平台，用於跨境電商Facebook廣告營銷ChatGPT/Claude付費訂閱國際採購（2026）
+# Kaka Card虛擬信用卡美國香港萬事達Visa虛擬卡發卡平台，用於跨境電商Facebook廣告營銷ChatGPT/Claude付費訂閱國際採購（2027）
 
 ## Kaka Card虛擬卡簡介
 
